@@ -6,3 +6,5 @@
 .e-secnum{letter-spacing:normal!important}
 .e-pin-n{letter-spacing:normal!important}
 .e-label.e-label-gold{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+em{letter-spacing:normal!important}
