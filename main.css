@@ -8,3 +8,4 @@
 .e-label.e-label-gold{letter-spacing:normal!important}
 /* qa-typo: Arabic labels never take letter-spacing */
 em{letter-spacing:normal!important}
+.e-arch-card-foot span{letter-spacing:normal!important}
