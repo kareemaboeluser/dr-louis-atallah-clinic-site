@@ -9,3 +9,6 @@
 /* qa-typo: Arabic labels never take letter-spacing */
 em{letter-spacing:normal!important}
 .e-arch-card-foot span{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+span,textPath,em{letter-spacing:normal!important}
